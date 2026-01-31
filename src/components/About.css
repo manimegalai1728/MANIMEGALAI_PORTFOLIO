@@ -1,0 +1,148 @@
+/* ABOUT SECTION */
+.about {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 60px;
+  background: linear-gradient(135deg, #05060f, #0b1d3a, #2a0845); /* same as hero */
+  color: white;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* LEFT SIDE */
+.about-left {
+  width: 45%;
+}
+
+.about-left h2 {
+  font-size: 42px;
+  color: #fff;
+}
+
+.about-left h2 span {
+  background: linear-gradient(135deg, #4cc9f0, #c77dff); /* hero gradient */
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.about-left p {
+  margin-top: 20px;
+  color: #ddd; /* match hero text */
+  line-height: 1.6;
+}
+
+/* AREA OF INTEREST BELOW ABOUT ME */
+.area-of-interest {
+  margin-top: 40px;       /* spacing below About Me text */
+  background: #111;        /* same as edu-card */
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #222;
+  box-shadow: 0 0 25px rgba(76, 201, 240, 0.4); /* glow like edu-card */
+  animation: pop 0.8s ease forwards; /* hero-style pop-in animation */
+}
+
+.area-of-interest h4 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.area-of-interest p {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.area-of-interest .highlight {
+  color: #4cc9f0;  /* hero accent color */
+  font-weight: bold;
+}
+
+/* RIGHT SIDE */
+.about-right {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* EDUCATION CARDS */
+.edu-card {
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #222;
+  box-shadow: 0 0 20px rgba(76, 201, 240, 0.4); /* glow like hero */
+  transition: transform 0.3s;
+}
+
+.edu-card:hover {
+  transform: translateY(-8px); /* small hover lift */
+}
+
+/* EDU CARD TEXT */
+.edu-card span {
+  color: #4cc9f0; /* hero accent */
+  font-size: 14px;
+}
+
+/* FLOATING ELEMENTS */
+.pop-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* ANIMATIONS */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+.pop-in {
+  animation: pop 0.8s ease forwards;
+}
+
+@keyframes pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.slide-in {
+  animation: slide 1s ease forwards;
+}
+
+@keyframes slide {
+  from { transform: translateX(40px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.fade-in {
+  animation: fade 1.5s ease forwards;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* BACKGROUND GLOW FOR ABOUT */
+.about .bg-circle {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.5;
+}
+
+.about .pink {
+  background: #c77dff;
+  top: 10%;
+  left: -100px;
+}
+
+.about .blue {
+  background: #4cc9f0;
+  bottom: 10%;
+  right: -100px;
+}

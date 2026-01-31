@@ -1,0 +1,47 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #000;
+  color: white;
+}
+
+/* MM round logo */
+.logo-circle {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff4ecd, #4facfe);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Nav links */
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.nav-links li:hover {
+  opacity: 1;
+}
+
+/* Hire Me button */
+.hire-btn {
+  background: linear-gradient(135deg, #ff4ecd, #4facfe);
+  border: none;
+  padding: 10px 22px;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+}
